@@ -1,0 +1,6 @@
+1
+Juniper Core
+WARN 08:00:01 gNB cluster drift detected
+ERROR 08:00:05 UPF latency exceeded thresholds
+END
+3
